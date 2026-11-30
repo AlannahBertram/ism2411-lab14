@@ -1,3 +1,6 @@
+#1. Filling in missing data feels the most ambiguous because I'm not always sure what value to use. I would want to know why the data is missing before deciding what to put there.
+#2.  I would make sure my comments explain why I made a change, not just what I did. This way someone else reading my code would understand why I made those decisions.
+#3.  The biggest thing I noticed after using describe() was that some values were much higher or lower than I expected. It helped me notice things about the data that I didn't see when I first loaded it.
 # Exercise 1
 import pandas as pd
 
